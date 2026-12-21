@@ -7,7 +7,7 @@
     ASSETS: {
       logo: 'assetcues-logo.png'
     },
-    DEFAULT_API_BASE: 'http://localhost:8001',
+    DEFAULT_API_BASE: 'https://audit-ai-zn3b.onrender.com',
     ENDPOINTS: {
       analyze: '/api/audit-ai',
       health: '/api/health'

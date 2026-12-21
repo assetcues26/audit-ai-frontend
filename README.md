@@ -123,7 +123,8 @@ try.
 
 The gear icon opens the settings panel.
 
-- **API base URL.** Where the audit service runs. The default is `http://localhost:8001`. **Save** keeps it in this
+- **API base URL.** Where the audit service runs. The default is `https://audit-ai-zn3b.onrender.com` (the service
+  on Render); for a service on your own machine, enter `http://localhost:8001`. **Save** keeps it in this
   browser, **Test connection** asks the service whether it is up, and **Reset to default** goes back to the default.
 - A saved address is used in place of the default. A browser that saved an older address keeps using it until
   **Reset to default** is pressed or another address is saved.
@@ -170,6 +171,8 @@ A full-screen password gate before anything else. It compares `SHA-256(password 
 `js/config.js`. It stops casual use only: the hash is public in the page's code and can be bypassed.
 
 - The password is the same as the Additional Asset frontend's. Never write it in any file.
+- The eye button in the password box shows the typed password, and hides it again. The lock always opens with
+  the password hidden.
 - The lock icon in the header locks the page again.
 - To switch the lock off, set `LOCK_ENABLED: false` in `js/config.js`.
 - To change the password, set `LOCK_HASH` to the hex SHA-256 of the new password followed by `LOCK_SALT`:
